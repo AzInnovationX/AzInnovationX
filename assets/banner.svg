@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Az InnovationX - Donde las ideas cobran vida">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.55" stop-color="#0f2a5c"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="1080" cy="-40" r="190" fill="#2563eb" opacity="0.35"/>
+  <circle cx="70" cy="330" r="170" fill="#db2777" opacity="0.28"/>
+  <circle cx="1010" cy="250" r="90" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.45"/>
+  <g fill="#93c5fd" opacity="0.8">
+    <circle cx="140" cy="70" r="3"/><circle cx="230" cy="45" r="2"/><circle cx="960" cy="70" r="3"/>
+    <circle cx="1040" cy="120" r="2"/><circle cx="110" cy="240" r="2"/><circle cx="1085" cy="215" r="3"/>
+  </g>
+  <text x="600" y="118" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="800" fill="#ffffff">Az <tspan fill="url(#accent)">InnovationX</tspan></text>
+  <rect x="470" y="142" width="260" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="600" y="192" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="600" fill="#e2e8f0">Donde las ideas cobran vida</text>
+  <text x="600" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#bfdbfe">Desarrollo web · E-commerce · Software con IA · México</text>
+</svg>
